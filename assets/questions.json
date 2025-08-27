@@ -1,0 +1,22 @@
+[
+  { "id": 1,  "clue": "Deniz aracı",                 "answer": "GEMİ",       "letters": 4 },
+  { "id": 2,  "clue": "Üzerine yazı yazılan tomarı", "answer": "RULO",       "letters": 4 },
+
+  { "id": 3,  "clue": "Evcil hayvan dostu",          "answer": "KÖPEK",      "letters": 5 },
+  { "id": 4,  "clue": "Değerli taş",                 "answer": "ELMAS",      "letters": 5 },
+
+  { "id": 5,  "clue": "Türkiye'nin başkenti",        "answer": "ANKARA",     "letters": 6 },
+  { "id": 6,  "clue": "Kahvaltının yıldızı",         "answer": "PEYNİR",     "letters": 6 },
+
+  { "id": 7,  "clue": "Yazın serinleten meyve",      "answer": "ŞEFTALİ",    "letters": 7 },
+  { "id": 8,  "clue": "Vurmalı çalgı",               "answer": "DARBUKA",    "letters": 7 },
+
+  { "id": 9,  "clue": "Tatlı atıştırmalık",          "answer": "KURABİYE",   "letters": 8 },
+  { "id": 10, "clue": "Acıyla özdeş sebze",          "answer": "BİBERLER",   "letters": 8 },
+
+  { "id": 11, "clue": "Kitapların evidir",           "answer": "KÜTÜPHANE",  "letters": 9 },
+  { "id": 12, "clue": "Yer sarsıntıları",            "answer": "DEPREMLER",  "letters": 9 },
+
+  { "id": 13, "clue": "Elektronik aygıt",            "answer": "BİLGİSAYAR", "letters": 10 },
+  { "id": 14, "clue": "İncecik dilimlenmiş ekmek",   "answer": "TOSTEKMEĞİ", "letters": 10 }
+]
