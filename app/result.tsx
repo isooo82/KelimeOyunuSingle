@@ -1,11 +1,14 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Button, Text, View } from 'react-native';
+import { addHighScore } from './lib/storage';
+
+type Row = { name: string; score: number };
 
 export default function Result() {
   const p = useLocalSearchParams<{ scores?: string; score?: string }>();
 
-  let rows: { name: string; score: number }[] = [];
+  let rows: Row[] = [];
   if (p.scores) {
     try { rows = JSON.parse(decodeURIComponent(p.scores)); } catch {}
   } else if (p.score) {
@@ -13,6 +16,17 @@ export default function Result() {
   }
 
   const sorted = [...rows].sort((a, b) => b.score - a.score);
+
+  // İnsan oyuncuyu tespit et (🤖 içermeyen satır)
+  const human = sorted.find(r => !r.name.includes('🤖')) ?? sorted[0];
+
+  // İlk render sonrası: skoru kaydet
+  useEffect(() => {
+    if (human) {
+      addHighScore({ name: human.name.replace(' (ben)', ''), score: human.score, date: Date.now() })
+        .catch(() => {});
+    }
+  }, [human?.name, human?.score]);
 
   return (
     <View style={{ flex:1, padding:16, gap:12 }}>
@@ -23,7 +37,10 @@ export default function Result() {
           <Text>Puan: {r.score}</Text>
         </View>
       ))}
-      <Button title="Ana Ekrana Dön" onPress={() => router.replace('/')} />
+      <View style={{ flexDirection:'row', gap:8 }}>
+        <Button title="Ana Ekran" onPress={() => router.replace('/')} />
+        <Button title="Yüksek Skorlar" onPress={() => router.push('/highscores')} />
+      </View>
     </View>
   );
 }

@@ -31,6 +31,13 @@ export default function Home() {
         title="Oyunu Başlat"
         onPress={() => router.push({ pathname: '/game', params: { name, bots: String(bots) } })}
       />
+
+      <View style={{ height:8 }} />
+      <Button title="Yüksek Skorlar" onPress={() => router.push('/highscores')} />
+
+      <View style={{ height:8 }} />
+      <Button title="Online Oyna (Beta)" onPress={() => router.push('/online')} />
+
     </View>
   );
 }
