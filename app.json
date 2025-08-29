@@ -12,12 +12,14 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.isooo82.kelimeoyunusingle",
+      "versionCode": 4,
+      "version": "1.0.4",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true,
-      "package": "com.isooo82.KelimeOyunuSingle"
+      "edgeToEdgeEnabled": true
     },
     "web": {
       "bundler": "metro",
